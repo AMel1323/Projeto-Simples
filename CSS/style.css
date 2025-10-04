@@ -1,0 +1,86 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Fundo com gradiente suave */
+body {
+  font-family: 'Arial', sans-serif;
+  height: 100vh;
+  background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+/* Container central */
+.container {
+  text-align: center;
+  background: rgba(255, 255, 255, 0.6);
+  padding: 20px 40px;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+/* Mensagem fofa */
+.mensagem {
+  font-size: 2rem;
+  color: #d6336c;
+  margin-bottom: 20px;
+}
+
+/* Botão */
+button {
+  padding: 10px 20px;
+  font-size: 1rem;
+  background: #d6336c;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.3s;
+}
+button:hover {
+  transform: scale(1.1);
+  background: #e85d8f;
+}
+
+/* Estilo dos corações animados */
+.heart {
+  position: absolute;
+  color: #ff4d6d;
+  font-size: 20px;
+  animation: fall 5s linear infinite;
+}
+
+@keyframes fall {
+  0% {
+    transform: translateY(-10vh) scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(110vh) scale(0.5);
+    opacity: 0;
+  }
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .mensagem {
+    font-size: 1.5rem;
+  }
+  button {
+    font-size: 0.9rem;
+  }
+}
+@media (max-width: 480px) {
+  .mensagem {
+    font-size: 1.2rem;
+  }
+  button {
+    padding: 8px 15px;
+  }
+}
